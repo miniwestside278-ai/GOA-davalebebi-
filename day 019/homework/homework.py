@@ -1,5 +1,5 @@
 # # davaleba 1.
-# # def funqcia qmnis tviton funqcias da miutitebs rom funqciaa
+# # def funqcia qmnis tviton funqcias da inaxavs bevr pirobas
 
 # # davaleba 2.
 
