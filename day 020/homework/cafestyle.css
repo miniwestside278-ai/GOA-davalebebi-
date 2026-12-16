@@ -1,0 +1,15 @@
+body {
+background-color:aliceblue;
+}
+
+#main {
+color: blueviolet;
+font-size: 70px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.prices {
+    color: brown;
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

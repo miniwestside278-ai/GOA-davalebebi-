@@ -42,7 +42,7 @@ def divisible_numbers():
 divisible_numbers()
 
 
-# davaleba 5.
+#  davaleba 5.
 
 def even_digit_char():
     name="hello,my name is Ben,and my last name is Dover"
