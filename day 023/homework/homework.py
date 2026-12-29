@@ -23,6 +23,7 @@ def greet(name="World"):
     print(f"Hello, {name}!")
 
 
+
 def count(number):
     i = 0
     while i <= number:
@@ -57,7 +58,6 @@ def check_number(number, min_value, max_value):
 def countdown(start, step):
     if step <= 0:
         print("step unda iyos 0-ze meti")
-        return
 
     while start >= 0:
         if start - step >= 0:
